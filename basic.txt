@@ -1,0 +1,6 @@
+To check the reverse and total Column
+
+from bookings.models import Booking
+
+for f in Booking._meta.get_fields():
+    print(f.name, "->", type(f).__name__, "(Reverse)" if f.auto_created else "(Column)")

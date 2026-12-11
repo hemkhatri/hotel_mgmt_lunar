@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.*
+local_settings.py
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Django Databases & Logs
+*.sqlite3
+*.db
+*.log
+*.pot
+
+# Static & Media Files
+/staticfiles/
+/static/
+/media/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
